@@ -1,0 +1,48 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     *
+     * @return void
+     */
+    public function up()
+{
+    Schema::create('books', function (Blueprint $table) {
+        $table->id();
+
+        $table->foreignId('category_id')->nullable()->constrained()->nullOnDelete();
+        $table->foreignId('author_id')->nullable()->constrained()->nullOnDelete();
+        $table->foreignId('publisher_id')->nullable()->constrained()->nullOnDelete();
+
+        $table->string('title');
+        $table->string('slug')->unique();
+        $table->decimal('price', 10, 2);
+        $table->decimal('sale_price', 10, 2)->nullable();
+        $table->integer('quantity')->default(0);
+        $table->longText('description')->nullable();
+        $table->string('cover_image')->nullable();
+        $table->string('target_audience')->nullable();
+        $table->string('size')->nullable();
+        $table->integer('pages')->nullable();
+        $table->string('format')->nullable();
+
+        $table->timestamps();
+    });
+}
+
+    /**
+     * Reverse the migrations.
+     *
+     * @return void
+     */
+    public function down()
+    {
+        Schema::dropIfExists('books');
+    }
+};

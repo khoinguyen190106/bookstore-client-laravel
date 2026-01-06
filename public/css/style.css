@@ -1,0 +1,913 @@
+/* Reset simple */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f6f6f6;
+}
+
+/* Header */
+.header {
+    background: #007bff;
+    padding: 15px 0;
+    text-align: center;
+    color: white;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.mid-header {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.left-logo .logo {
+    font-size: 24px;
+    color: #007bff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Search */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-box form {
+    display: flex;
+    align-items: center;
+}
+
+/* Input */
+.search-box input {
+    width: 350px;
+    height: 45px;          /* CHIỀU CAO BẰNG BUTTON */
+    padding: 0 18px;
+    border-radius: 45px;   /* BO GÓC HOÀN HẢO */
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.search-box input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.4);
+}
+
+/* Nút Tìm */
+.search-box button {
+    height: 45px;          /* CHIỀU CAO BẰNG INPUT */
+    padding: 0 20px;
+    border-radius: 45px;   /* BO GÓC ĐỀU */
+    background: #007bff;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.search-box button:hover {
+    background: #005fcc;
+}
+
+
+
+
+/* User area */
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-area span {
+    color: #333;
+    font-size: 14px;
+}
+
+.user-area .logout {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.cart-icon {
+    font-size: 22px;
+    color: gray;
+}
+
+/* ===== NAVBAR ===== */
+.main-nav {
+    background: #333;
+    width: 100%;
+    display: flex;
+    justify-content:center; /* Căn giữa menu */
+}
+
+.main-nav > ul {
+    margin: 0;
+    padding: 0 20px;
+    display: flex;
+    list-style: none;
+    justify-content: center;        /* Canh giữa menu */
+    transform: translateX(-88%);     /* Đẩy nhóm chữ sang phải 25% */
+}
+
+
+.main-nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;         /* Chữ to hơn */
+    transition: 0.2s ease;
+}
+
+.main-nav ul li a:hover {
+    background: #555;
+    border-radius: 6px;
+}
+
+
+/* USER + CART AREA */
+.user-cart {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-link {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 14px;
+}
+
+.header-link:hover {
+    text-decoration: underline;
+}
+
+.header-user {
+    font-size: 14px;
+    color: #333;
+}
+
+.cart-btn {
+    font-size: 24px;
+    color: gray;
+    text-decoration: none;
+}
+
+.cart-btn:hover {
+    color: #007bff;
+}
+
+/* Container */
+.container {
+    width: 1200px;
+    margin: auto;
+    padding: 25px 0;
+}
+
+/* Grid sách */
+.book-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.book-item {
+    width: 220px;
+    margin: 10px;
+    background: #fff;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 0 5px #ccc;
+}
+
+.book-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.book-item p {
+    margin: 5px 0;
+}
+
+.book-item a {
+    text-decoration: none;
+    color: blue;
+}
+
+/* Cart table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table tr th,
+table tr td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    padding: 8px 14px;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Checkout */
+.checkout-box {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+
+/*phần người dùng*/
+.user-info-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px 0;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.user-info-box p {
+    margin: 5px 0;
+}
+
+.profile-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.profile-link:hover {
+    background: #0056b3;
+}
+
+
+
+.header-user {
+    margin-right: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.logout {
+    color: red !important;
+}
+
+/*Trang profile8*/
+.profile-container {
+    width: 50%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.profile-box {
+    margin-bottom: 30px;
+}
+
+.profile-box h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.btn {
+    background: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0056c7;
+}
+
+.alert-success {
+    color: green;
+    margin-bottom: 10px;
+}
+
+.alert-error {
+    color: red;
+    margin-bottom: 10px;
+}
+
+
+/*Trang chi tiết sản phẩm*/
+.product-detail-container {
+    display: flex;
+    gap: 40px;
+    margin: 30px auto;
+    max-width: 1200px;
+}
+
+.product-images {
+    display: flex;
+    gap: 20px;
+}
+
+.image-thumbs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.thumb-img {
+    width: 80px;
+    height: 110px;
+    object-fit: cover;
+    border: 2px solid #eee;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.thumb-img:hover {
+    border-color: #d00;
+}
+
+.image-main .main-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: 2px solid #eee;
+}
+
+.product-info {
+    flex: 1;
+}
+
+.product-title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-price {
+    margin: 15px 0;
+}
+
+.price-current {
+    font-size: 28px;
+    font-weight: bold;
+    color: #e60000;
+}
+
+.price-old {
+    text-decoration: line-through;
+    margin-left: 10px;
+    color: #888;
+}
+
+.discount {
+    margin-left: 10px;
+    color: #00a000;
+}
+
+.product-meta {
+    margin: 15px 0;
+    padding-left: 16px;
+}
+
+.product-meta li {
+    margin-bottom: 6px;
+}
+
+.cart-form {
+    margin-top: 20px;
+}
+
+.qty-box {
+    display: flex;
+    align-items: center;
+    width: 150px;
+    background: #f5f5f5;
+    border-radius: 5px;
+    
+    margin-bottom: 15px;
+}
+
+.qty-btn {
+    background: #ddd;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.qty-box input {
+    width: 60px;
+    text-align: center;
+    border: none;
+    background: #fff;
+}
+
+.btn-add-cart {
+    background: #d80000;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    width: 260px;
+    margin-top: 10px;
+}
+
+.btn-buy-now {
+    background: #444;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    width: 260px;
+    margin-top: 10px;
+}
+
+/* Container trái phải */
+.product-detail-container {
+    display: flex;
+    gap: 40px;
+}
+
+/* Khung ảnh */
+.product-images,
+.image-main {
+    width: 450px !important;
+}
+
+/* Ảnh chính */
+.main-img {
+    width: 450px !important;
+    height: 510px !important;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/*Biểu tượng giỏ hàng*/
+.cart-btn {
+    position: relative;
+    font-size: 22px;
+    color: #333;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+
+/*Trang giỏ hàng*/
+/* --- CART PAGE CSS --- */
+.cart-container {
+    width: 80%;
+    margin: 40px auto;
+}
+
+.cart-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.cart-table th,
+.cart-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.cart-table th {
+    background: #f4f4f4;
+    font-weight: bold;
+}
+
+.cart-product {
+    display: flex;
+    align-items: center;
+}
+
+.cart-product img {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.qty-box {
+    width: 50px;
+    padding: 5px;
+}
+
+.cart-remove-btn {
+    color: red;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.cart-summary {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.cart-summary p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.checkout-btn {
+    background: #d60000;
+    padding: 10px 25px;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    background: #940000;
+}
+
+.empty-cart {
+    text-align: center;
+    font-size: 22px;
+    margin-top: 50px;
+}
+
+.back-home {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-home a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #007bff;
+}
+
+.back-home a:hover {
+    text-decoration: underline;
+}
+.out-of-stock-row {
+    opacity: 0.6;
+    background: #ffe5e5;
+}
+
+
+/*Số lượng sản phẩm khi thêm vào giỏ hàng*/
+/* --- FIX SỐ LƯỢNG KHÔNG HIỂN THỊ ĐÚNG --- */
+.qty-box {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin: 10px 0 !important;
+}
+
+.qty-box .qty-btn {
+    width: 40px !important;
+    height: 40px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    background: #f1f1f1 !important;
+    border: 1px solid #ccc !important;
+    border-radius: 6px !important;
+    font-size: 22px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    user-select: none !important;
+}
+
+.qty-box .qty-input {
+    width: 70px !important;
+    height: 40px !important;
+    text-align: center !important;
+    font-size: 20px !important;
+    border: 1px solid #ccc !important;
+    border-radius: 6px !important;
+}
+
+/* ==== PROFILE PAGE ===== */
+
+/* Container tổng */
+.profile-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+/* Tiêu đề trang */
+.profile-title {
+    font-size: 26px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Nhóm section */
+.profile-section {
+    margin-top: 30px;
+}
+
+.profile-section h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Input */
+.profile-form input[type="text"],
+.profile-form input[type="email"],
+.profile-form input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 8px 0 15px 0;
+}
+
+/* Button chính */
+.btn-save {
+    background: #007bff;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 10px;
+}
+
+.btn-save:hover {
+    background: #0056b3;
+}
+
+/* Nút xoá tài khoản */
+.btn-delete {
+    background: crimson;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background: #b30000;
+}
+
+
+/*Book-detail*/
+.vol-buttons { display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+.vol-btn {
+  padding:8px 12px;
+  border:1px solid #ccc;
+  background:#fff;
+  cursor:pointer;
+  border-radius:4px;
+}
+.vol-btn.active {
+  border-color:#e74c3c;
+  background:#fff0f0;
+  box-shadow:0 0 0 3px rgba(231,76,60,0.08);
+}
+.image-main img { max-width:420px; width:100%; height:auto; display:block; }
+.left { float:left; width:45%; padding-right:20px; }
+.right { float:right; width:50%; }
+.clearfix::after { content:''; display:block; clear:both; }
+
+
+/*Trang giới thiệu và liên hệ*/
+.about {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    line-height: 1.8;
+    font-size: 17px;
+    color: #333;
+}
+
+.about h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #1a73e8;
+}
+
+.about p {
+    text-align: justify;
+    margin-top: 10px;
+}
+
+.about p br {
+    margin-bottom: 10px;
+}
+
+.about p::first-letter {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+
+/*Thông báo cập nhật thông tin với mật khẩu thành công*/
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #c3e6cb;
+    font-size: 16px;
+}
+
+
+/*Hiển thị lịch sử đơn hàng*/
+.history{
+    margin-top: 2px;
+    display: inline-block;
+            padding: 10px 18px;
+            background: #007bff;
+            color: #fff;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+}
+
+/*Trang login*/
+/* ---- LOGIN PAGE ---- */
+
+.auth-container {
+    width: 450px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.auth-container h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #222;
+}
+
+.auth-form label {
+    margin-top: 12px;
+    margin-bottom: 5px;
+    display: block;
+    font-weight: bold;
+    color: #333;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.auth-btn {
+    width: 100%;
+    background: #28a745;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.auth-btn:hover {
+    background: #1f8a38;
+}
+
+.auth-link {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.auth-link a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.auth-link a:hover {
+    text-decoration: underline;
+}
+
+/*Danh mục sách*/
+.main-nav .dropdown-menu {
+    display: none;
+    position: absolute;
+    background: #444;
+    padding: 10px 0;
+    list-style: none;
+}
+
+
+/* Hiện khi hover */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li a {
+    padding: 10px 15px;
+    display: block;
+    color: #fff;
+}
+
+.dropdown-menu li a:hover {
+    background: #444;
+}
+/* USER DROPDOWN */
+.user-dropdown {
+    position: relative;
+}
+
+.dropdown-menu-user {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    min-width: 180px;
+    z-index: 99999;
+}
+
+.user-dropdown:hover .dropdown-menu-user {
+    display: block;
+}
+
